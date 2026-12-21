@@ -2,6 +2,8 @@
 
 M. Shahzaib Bashir · ID 592415 · CS-117
 
+[Lab report and screenshots](report.md) · [Backup warning pull request](https://github.com/Coder-Pro-Max1/CS117-Campus-Help-Desk/pull/1)
+
 ## Help desk page
 
 Run `python -m http.server 8000 --bind 127.0.0.1` in the project folder. Open [localhost:8000](http://localhost:8000/). Pick a device, describe the fault and copy the note or show it at the front desk. The page does not store or send the text. Press Ctrl+C to stop the server.
