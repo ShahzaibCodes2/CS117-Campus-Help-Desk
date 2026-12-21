@@ -2,7 +2,7 @@
 
 M. Shahzaib Bashir · ID 592415 · CS-117
 
-[Lab report and screenshots](report.md) · [Backup warning pull request](https://github.com/Coder-Pro-Max1/CS117-Campus-Help-Desk/pull/1)
+[Lab report and screenshots](report.md) · [Backup warning pull request](https://github.com/ShahzaibCodes2/CS117-Campus-Help-Desk/pull/1)
 
 ## Help desk page
 
