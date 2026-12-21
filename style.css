@@ -65,6 +65,21 @@ button:hover { background: #eff6f1; }
 button[type=submit] { background: #12644f; color: white; border-color: #12644f; }
 button[type=submit]:hover { background: #0a493a; }
 #message { margin-top: 10px; }
+@media (min-width: 781px) and (max-height: 740px) {
+  .bar { padding: 10px 0; }
+  main { padding: 16px 0; }
+  .illustration { width: 142px; }
+  h1 { font-size: 43px; margin: 12px 0; }
+  ol { margin-top: 18px; }
+  li { margin: 10px 0; }
+  .desk { padding: 17px 25px; }
+  h2 { margin-bottom: 8px; font-size: 22px; }
+  label { margin: 8px 0 4px; }
+  select, button { padding-block: 7px; }
+  textarea { min-height: 74px; height: 78px; }
+  .preview { padding: 9px 14px; margin: 12px 0; }
+  #message { margin-top: 7px; }
+}
 @media (max-width: 780px) {
   main { grid-template-columns: 1fr; max-width: 540px; gap: 14px; }
   .illustration { width: 120px; }
